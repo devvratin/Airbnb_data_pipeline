@@ -1,0 +1,9 @@
+sources:
+  - name: dbt_tables
+    database: AIRBNB 
+    schema: dbt_tables
+    tables:
+      - name: listings
+      - name: bookings
+      - name: hosts
+      

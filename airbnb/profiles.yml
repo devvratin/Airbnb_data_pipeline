@@ -1,0 +1,13 @@
+airbnb:
+  outputs:
+    dev:
+      account: ZYRXFZD-XP14439
+      database: AIRBNB
+      password: De@12022003333
+      role: ACCOUNTADMIN
+      schema: PUBLIC
+      threads: 1
+      type: snowflake
+      user: JONSNOW
+      warehouse: COMPUTE_WH
+  target: dev
