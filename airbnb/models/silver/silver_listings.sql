@@ -1,5 +1,6 @@
 SELECT 
     "listing_id",
+    "host_id",
     "property_type",
     "room_type",
     "bedrooms",
