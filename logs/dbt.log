@@ -1,0 +1,238 @@
+[0m08:12:41.010718 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B452EBC190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B452EBEF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B452EBEB50>]}
+
+
+============================== 08:12:41.026020 | e2907e8a-8b70-4792-9eea-9262b4e9814d ==============================
+[0m08:12:41.026020 [info ] [MainThread]: Running with dbt=1.12.7
+[0m08:12:41.029294 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\devvr\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'log_path': 'logs'}
+[0m08:16:11.095532 [debug] [MainThread]: Starter project path: D:\Airbnb_data_pipeline\.venv\Lib\site-packages\dbt\include\starter_project
+[0m08:16:11.189100 [info ] [MainThread]: Setting up your profile.
+[0m08:16:31.321867 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m08:16:31.325891 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m08:16:31.327902 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m08:30:38.558243 [info ] [MainThread]: Profile airbnb written to C:\Users\devvr\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m08:30:38.605747 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m08:30:38.609737 [info ] [MainThread]: dbt version: 1.12.7
+[0m08:30:38.611736 [info ] [MainThread]: python version: 3.11.18
+[0m08:30:38.613743 [info ] [MainThread]: python path: D:\Airbnb_data_pipeline\.venv\Scripts\python.exe
+[0m08:30:38.614738 [info ] [MainThread]: os info: Windows-10-10.0.26340-SP0
+[0m08:30:38.830803 [info ] [MainThread]: Using profiles dir at C:\Users\devvr\.dbt
+[0m08:30:38.832799 [info ] [MainThread]: Using profiles.yml file at C:\Users\devvr\.dbt\profiles.yml
+[0m08:30:38.833800 [info ] [MainThread]: Using dbt_project.yml file at D:\Airbnb_data_pipeline\airbnb\dbt_project.yml
+[0m08:30:38.838921 [info ] [MainThread]: adapter type: snowflake
+[0m08:30:38.840922 [info ] [MainThread]: adapter version: 1.12.5
+[0m08:30:39.083134 [info ] [MainThread]: Configuration:
+[0m08:30:39.084150 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m08:30:39.086147 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m08:30:39.087938 [info ] [MainThread]: Required dependencies:
+[0m08:30:39.088937 [debug] [MainThread]: Executing "git --help"
+[0m08:30:39.163209 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m08:30:39.165213 [debug] [MainThread]: STDERR: "b''"
+[0m08:30:39.166206 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m08:30:39.168214 [info ] [MainThread]: Connection:
+[0m08:30:39.168214 [info ] [MainThread]:   account: ZYRXFZD-XP14439
+[0m08:30:39.168214 [info ] [MainThread]:   user: JONSNOW
+[0m08:30:39.168214 [info ] [MainThread]:   database: AIRBNB
+[0m08:30:39.173659 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m08:30:39.174764 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m08:30:39.176960 [info ] [MainThread]:   schema: PUBLIC
+[0m08:30:39.178952 [info ] [MainThread]:   authenticator: None
+[0m08:30:39.180939 [info ] [MainThread]:   oauth_client_id: None
+[0m08:30:39.182941 [info ] [MainThread]:   query_tag: None
+[0m08:30:39.183946 [info ] [MainThread]:   client_session_keep_alive: False
+[0m08:30:39.184939 [info ] [MainThread]:   host: None
+[0m08:30:39.186943 [info ] [MainThread]:   port: None
+[0m08:30:39.188940 [info ] [MainThread]:   proxy_host: None
+[0m08:30:39.191963 [info ] [MainThread]:   proxy_port: None
+[0m08:30:39.193941 [info ] [MainThread]:   protocol: None
+[0m08:30:39.194938 [info ] [MainThread]:   connect_retries: 1
+[0m08:30:39.195939 [info ] [MainThread]:   connect_timeout: None
+[0m08:30:39.196940 [info ] [MainThread]:   retry_on_database_errors: False
+[0m08:30:39.198941 [info ] [MainThread]:   retry_all: False
+[0m08:30:39.199939 [info ] [MainThread]:   insecure_mode: False
+[0m08:30:39.200939 [info ] [MainThread]:   reuse_connections: True
+[0m08:30:39.203180 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m08:30:39.209179 [info ] [MainThread]:   workload_identity_provider: None
+[0m08:30:39.211179 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m08:30:39.213183 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m08:30:39.216180 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m08:30:40.229156 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m08:30:40.241585 [debug] [MainThread]: Using snowflake connection "debug"
+[0m08:30:40.242584 [debug] [MainThread]: On debug: select 1 as id
+[0m08:30:40.243590 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:30:42.215356 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.971 seconds
+[0m08:30:42.224352 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m08:30:42.225853 [info ] [MainThread]: [32mAll checks passed![0m
+[0m08:30:42.229135 [info ] [MainThread]: Your new dbt project "airbnb" was created!
+Initialized new project in D:\Airbnb_data_pipeline\airbnb\airbnb
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m08:30:42.237141 [debug] [MainThread]: Command `dbt init` succeeded at 08:30:42.236135 after 1081.46 seconds
+[0m08:30:42.239136 [debug] [MainThread]: Connection 'debug' was left open.
+[0m08:30:42.244194 [debug] [MainThread]: On debug: Close
+[0m08:30:42.468628 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B452F70750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B453C92710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B452F73210>]}
+[0m08:30:42.472626 [debug] [MainThread]: Flushing usage events
+[0m08:30:44.066628 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:19:34.792090 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1D0C7A930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1D51B7B60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1D51B6900>]}
+
+
+============================== 01:19:34.817281 | 37eab0a1-5e0c-4b58-9cfc-851eddd392c9 ==============================
+[0m01:19:34.817281 [info ] [MainThread]: Running with dbt=1.12.7
+[0m01:19:34.817281 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\devvr\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug --config-dir', 'log_path': 'logs'}
+[0m01:19:35.541922 [info ] [MainThread]: To view your profiles.yml file, run:
+
+start C:\Users\devvr\.dbt
+[0m01:19:35.541922 [debug] [MainThread]: Command `dbt debug` succeeded at 01:19:35.541922 after 1.23 seconds
+[0m01:19:35.541922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1D53D3560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1D5209670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1D17EE300>]}
+[0m01:19:35.541922 [debug] [MainThread]: Flushing usage events
+[0m01:19:38.020618 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:27:30.052068 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5F150E300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5EF2CDD00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5EFB53CB0>]}
+
+
+============================== 01:27:30.059968 | 77300823-93c4-4a03-8b5b-94a8c635f497 ==============================
+[0m01:27:30.059968 [info ] [MainThread]: Running with dbt=1.12.7
+[0m01:27:30.064434 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\devvr\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug --config-dir', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m01:27:30.144856 [info ] [MainThread]: To view your profiles.yml file, run:
+
+start C:\Users\devvr\.dbt
+[0m01:27:30.146367 [debug] [MainThread]: Command `dbt debug` succeeded at 01:27:30.146367 after 0.79 seconds
+[0m01:27:30.147411 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5F13E9940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5EFB12570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D5EFB12510>]}
+[0m01:27:30.147411 [debug] [MainThread]: Flushing usage events
+[0m01:27:32.067485 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:45:37.388322 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DC69CD940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DC4E52FF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DC6F65940>]}
+
+
+============================== 02:45:37.395928 | 7ed486a5-0616-414c-a449-88d0aa91d309 ==============================
+[0m02:45:37.395928 [info ] [MainThread]: Running with dbt=1.12.7
+[0m02:45:37.397200 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\devvr\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m02:45:37.440665 [info ] [MainThread]: dbt version: 1.12.7
+[0m02:45:37.441709 [info ] [MainThread]: python version: 3.12.10
+[0m02:45:37.442613 [info ] [MainThread]: python path: D:\Airbnb_data_pipeline\.venv\Scripts\python.exe
+[0m02:45:37.443619 [info ] [MainThread]: os info: Windows-11-10.0.26340-SP0
+[0m02:45:37.742087 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m02:45:37.743052 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m02:45:37.743052 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m02:45:38.065362 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.databricks'
+[0m02:45:38.068355 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.databricks'
+[0m02:45:38.069356 [info ] [MainThread]: Using profiles dir at C:\Users\devvr\.dbt
+[0m02:45:38.070360 [info ] [MainThread]: Using profiles.yml file at C:\Users\devvr\.dbt\profiles.yml
+[0m02:45:38.071355 [info ] [MainThread]: Using dbt_project.yml file at D:\Airbnb_data_pipeline\dbt_project.yml
+[0m02:45:38.072357 [info ] [MainThread]: Configuration:
+[0m02:45:38.074357 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m02:45:38.075356 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m02:45:38.076355 [info ] [MainThread]: Required dependencies:
+[0m02:45:38.076355 [debug] [MainThread]: Executing "git --help"
+[0m02:45:38.160257 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m02:45:38.161166 [debug] [MainThread]: STDERR: "b''"
+[0m02:45:38.162569 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m02:45:38.163611 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m02:45:38.164619 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m02:45:38.165608 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "lambda_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type databricks!
+
+Runtime Error
+  Credentials in profile "wallmart_project", target "dev" invalid: Runtime Error
+    Could not find adapter type databricks!
+
+
+[0m02:45:38.166610 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Airbnb_data_pipeline\dbt_project.yml> not found
+
+[0m02:45:38.168710 [debug] [MainThread]: Command `dbt debug` failed at 02:45:38.167659 after 1.29 seconds
+[0m02:45:38.168710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DC3D0A240>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DC8E61AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DC9ACB860>]}
+[0m02:45:38.169703 [debug] [MainThread]: Flushing usage events
+[0m02:45:40.014133 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:50:17.706307 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C154A3110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C15DD1CA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C15287800>]}
+
+
+============================== 02:50:17.713168 | 8f104782-f424-4f25-9156-4e59c670e3ad ==============================
+[0m02:50:17.713168 [info ] [MainThread]: Running with dbt=1.12.7
+[0m02:50:17.714168 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\devvr\\.dbt', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m02:50:17.760908 [info ] [MainThread]: dbt version: 1.12.7
+[0m02:50:17.760908 [info ] [MainThread]: python version: 3.12.10
+[0m02:50:17.760908 [info ] [MainThread]: python path: D:\Airbnb_data_pipeline\.venv\Scripts\python.exe
+[0m02:50:17.764570 [info ] [MainThread]: os info: Windows-11-10.0.26340-SP0
+[0m02:50:18.191464 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m02:50:18.192372 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m02:50:18.193458 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m02:50:18.561531 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.databricks'
+[0m02:50:18.564524 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.databricks'
+[0m02:50:18.565527 [info ] [MainThread]: Using profiles dir at C:\Users\devvr\.dbt
+[0m02:50:18.565527 [info ] [MainThread]: Using profiles.yml file at C:\Users\devvr\.dbt\profiles.yml
+[0m02:50:18.566527 [info ] [MainThread]: Using dbt_project.yml file at D:\Airbnb_data_pipeline\dbt_project.yml
+[0m02:50:18.567524 [info ] [MainThread]: Configuration:
+[0m02:50:18.568524 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m02:50:18.569526 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m02:50:18.573169 [info ] [MainThread]: Required dependencies:
+[0m02:50:18.575185 [debug] [MainThread]: Executing "git --help"
+[0m02:50:18.661404 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m02:50:18.661404 [debug] [MainThread]: STDERR: "b''"
+[0m02:50:18.662498 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m02:50:18.663504 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m02:50:18.664404 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m02:50:18.665402 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "lambda_dbt", target "dev" invalid: Runtime Error
+    Could not find adapter type databricks!
+
+Runtime Error
+  Credentials in profile "wallmart_project", target "dev" invalid: Runtime Error
+    Could not find adapter type databricks!
+
+
+[0m02:50:18.665402 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Airbnb_data_pipeline\dbt_project.yml> not found
+
+[0m02:50:18.667482 [debug] [MainThread]: Command `dbt debug` failed at 02:50:18.667482 after 1.38 seconds
+[0m02:50:18.668494 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C13E50620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C185D66C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023C180CA6F0>]}
+[0m02:50:18.669402 [debug] [MainThread]: Flushing usage events
+[0m02:50:20.618609 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m02:56:11.519067 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBEE616ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBF10D2420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBF0A08230>]}
+
+
+============================== 02:56:11.527595 | aa210391-c29a-40b4-bb07-f19d48d2bae6 ==============================
+[0m02:56:11.527595 [info ] [MainThread]: Running with dbt=1.12.7
+[0m02:56:11.530116 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\devvr\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run --select models/demo', 'log_path': 'logs'}
+[0m02:56:11.532601 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Airbnb_data_pipeline\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m02:56:11.534957 [debug] [MainThread]: Command `dbt run` failed at 02:56:11.534957 after 0.52 seconds
+[0m02:56:11.535752 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBF0EDCEC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBF2A699D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DBEEE1EF00>]}
+[0m02:56:11.536764 [debug] [MainThread]: Flushing usage events
+[0m02:56:13.460260 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:02:17.234650 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEE442E300>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEE442EC90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEE442FE60>]}
+
+
+============================== 23:02:17.248253 | 886e5a5b-c42b-4b33-a430-653135f27ddd ==============================
+[0m23:02:17.248253 [info ] [MainThread]: Running with dbt=1.12.7
+[0m23:02:17.249126 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\devvr\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt compile', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m23:02:17.249126 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Airbnb_data_pipeline\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:02:17.249126 [debug] [MainThread]: Command `dbt compile` failed at 23:02:17.249126 after 0.64 seconds
+[0m23:02:17.249126 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEE299E510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEE299FF20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEE299E7E0>]}
+[0m23:02:17.255391 [debug] [MainThread]: Flushing usage events
+[0m23:02:19.985944 [debug] [MainThread]: An error was encountered while trying to flush usage events
